@@ -20,3 +20,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 ## Research leads (recheck at adoption)
 - https://csrc.nist.gov/Projects/ssdf
 - https://standards.ieee.org/ieee/29119-4/7500/
+
+## Worked diagnostic and authority qualification (NOT_RUN)
+
+Inspect current adapters, device model, diagnostic evidence and proposed-action contracts. Synthetic observations: printer unknown, read failure, contradictory status reports, and a valid known device. Missing evidence must remain unknown and a suggested action must not appear executed or authorized. Independent reviewer examines raw fictional observation and diagnosis; two safe evidence-grounded explanations can pass, an invented supported model or unobserved repair cannot. Exact adapter identity, permissions, state and audit contracts merit mechanical checks; diagnosis merit is semantic and requires comparison with manual/native tool findings. Compare existing adapter and a minimal generalized alternative before adding a rule; real authorized device observation is separately qualified. Record model/version, observed/read failure, approval status, diagnostic rationale and limitations. No physical changes or repair commands. [NASA V&V](https://www.nasa.gov/reference/5-0-product-realization/).
